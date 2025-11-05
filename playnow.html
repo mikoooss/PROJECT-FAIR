@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Play Rocket League</title>
+    <link rel="icon" href="rocket.png">
+</head>
+<body>
+    <div class="container">
+        <div class="navbar">
+            <a href="https://store.epicgames.com/ru/"><img class="navbar1" src="epicgameslogo.png"></a>
+            <a href="index.html"><img class="navbar2" src="Logo Rocket League.svg"></a>
+            <a href="learnmore.html"><div class="navbar3">Season 20</div></a>
+            <div class="navbar4">News</div>
+            <div class="navbar5">Competitive</div>
+            <div class="navbar6">Support</div>
+            <a href="https://sideswipe.rocketleague.com/en/"><div class="navbar7">Sideswipe</div></a>
+            <img class="navbar8" src="searchicon 1.png">
+            <img class="navbar9" src="worldicon 1.png">
+            <a href="https://www.epicgames.com/id/login?response_type=code&client_id=xyza7891S3TB8BWASuQTL0hHlcByBe6q&redirect_uri=https%3A%2F%2Fwww.rocketleague.com%2Fsignin%2Fcallback%3Flang%3Den&state=nimpWtkYXqB1YKdciPtelMq1w1m6Wk9l0ejCsTMXiNQ&code_challenge_method=S256&code_challenge=v8K1L_W9oDJ3Vt29hwfqr450kOBF4ZX3FcwnpoiBj04&scope=openid"><button class="navbar10">Sign In</button></a>
+            <a href="playnow.html"><button class="navbar11">Play Now!</button></a>
+    </div>
+        <img class="mainphoto" src="playrl.webp">
+        <div class="maintext"><h1>HOW WOULD YOU LIKE TO PLAY?</h1></div>
+        <div class="boxes">
+        <a href="https://store.epicgames.com/en-US/p/rocket-league"><div class="boxone">
+           <img class="iconpc" src="icon_pc_w.png">
+           <h2 class="pc">PC</h2>
+        </div>
+        </a>
+        <a href="https://store.playstation.com/en-us/product/UP2002-CUSA01163_00-ROCKETLEAGUENA01/"><div class="boxtwo">
+           <img class="iconps" src="icon_playstation_w.png">
+           <h2 class="ps">Playstation</h2>
+        </div>
+        </a>
+        <a href="https://www.xbox.com/en-us/games/store/Rocket-League/C125W9BG2K0V"><div class="boxthree">
+           <img class="iconxbox" src="icon_xbox_w.png">
+           <h2 class="xbox">Xbox</h2>
+        </div>
+        </a>
+        <a href="https://www.nintendo.com/us/store/products/rocket-league-switch/"><div class="boxfour">
+           <img class="iconnintendo" src="icon_switch_w.png">
+           <h2 class="nintendo">Nintendo</h2>
+        </div>
+        </a>
+        </div>
+    </div>
+</body>
+<style>
+    body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: rgb(0, 0, 0);
+    height: 850px;
+    color: white;
+    }
+    a{
+        color: white;
+        text-decoration: none;
+    }
+    body::-webkit-scrollbar{
+        display: none;
+    }
+    .navbar{
+        margin-top: -8px;
+        background-color: #0f0f18;
+        width: 1508px;
+        height: 40px;
+        padding: 15px;
+        display: flex;
+        flex-direction: row;
+        color: white;
+        font-size: 17px;
+        gap: 40px;
+        margin-left: -10px;
+    }
+    .navbar1{
+        margin-top: 3px;
+        margin-left: 10px;
+        width: 33px;
+        height: 33px;
+        transition: 0.15s ease-in-out;
+        cursor: pointer;
+    }
+    .navbar1:hover{
+        opacity: 50%;
+    }
+    .navbar2{
+        width: 70px;
+        height: 70px;
+        margin-top: -15.5px;
+        transition: 0.15s ease-in-out;
+        cursor: pointer;
+    }
+    .navbar2:hover{
+        opacity: 50%;
+    }
+    .navbar3, .navbar4, .navbar5, .navbar6, .navbar7{
+        margin-top: 7px;
+        cursor: pointer;
+        transition: 0.15s ease-in-out;
+    }
+    .navbar3:hover, .navbar4:hover, .navbar5:hover, .navbar6:hover, .navbar7:hover{
+        opacity: 50%;
+    }
+    .navbar8{
+        width: 25px;
+        height: 25px;
+        cursor: pointer;
+        transition: 0.15s ease-in-out;
+        margin-top: 8px;
+        margin-left: 1210px;
+        position: absolute;
+        z-index: 99;
+    }
+    .navbar8:hover{
+        opacity: 50%;
+    }
+    .navbar9{
+        width: 20px;
+        height: 20px;
+        cursor: pointer;
+        transition: 0.15s ease-in-out;
+        margin-top: 10px;
+        position: absolute;
+        z-index: 100;
+        margin-left: 1250px;
+    }
+    .navbar9:hover{
+        opacity: 50%;
+    }
+    .navbar10{
+        width: 80px;
+        height: 33px;
+        background-color: #33333a;
+        color: white;
+        border-radius: 8px;
+        border: #33333a;
+        font-size: 15px;
+        margin-left: 550px;
+        cursor: pointer;
+        transition: 0.15s ease-in-out;
+        margin-top: 4px;
+    }
+    .navbar10:hover{
+        background-color: #80808a;
+    }
+    .navbar11{
+        width: 95px;
+        height: 33px;
+        margin-left: -25px;
+        background-color: #faa41a;
+        color: black;
+        border-radius: 8px;
+        font-size: 15px;
+        border: #faa41a;
+        cursor: pointer;
+        transition: 0.15s ease-in-out;
+        margin-top: 4px;
+    }
+    .navbar11:hover{
+        background-color: #c38015;
+    }
+    .mainphoto{
+        width: 1537px;
+        margin-left: -9px;
+        position: relative;
+        opacity: 35%;
+    }
+    .maintext{
+        position: absolute;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: -700px;
+        font-size: 27px;
+        margin-left: 325px;
+    }
+    .iconpc, .iconps, .iconxbox, .iconnintendo{
+        width: 60px;
+    }
+    .pc, .ps, .xbox, .nintendo{
+        font-size: 15px;
+        font-weight: 500;
+    }
+    .boxes{
+        display: grid;
+        grid-template-columns: repeat(4, 160px);
+        gap: 30px;
+        position: absolute;
+        margin-top: -500px;
+        margin-left: 390px;
+        z-index: 1000;
+    }
+    .boxone, .boxtwo, .boxthree, .boxfour{
+        width: 160px;
+        height: 130px;
+        background-color: rgba(255, 255, 255, 0.227);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border-radius: 10px;
+        border: 2px solid rgba(255, 255, 255, 0.227);
+        transition: 0.1s ease-in-out;
+    }
+    .boxone:hover, .boxtwo:hover, .boxthree:hover, .boxfour:hover{
+        border: 2px solid white;
+    }
+    @media (max-width: 450px){
+    body{
+        overflow-x: hidden;
+        height: auto;
+    }
+    .navbar{
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: auto;
+        gap: 10px;
+        font-size: 14px;
+        padding: 10px;
+    }
+    .navbar1,
+    .navbar2{
+        width: 35px;
+        height: 35px;
+        margin: 0;
+    }
+    .navbar3, .navbar4, .navbar5, .navbar6, .navbar7{
+        display: none;
+    }
+    .navbar8, .navbar9{
+        position: static;
+        width: 22px;
+        height: 22px;
+        margin: 0;
+    }
+    .navbar10, .navbar11{
+        width: 100px;
+        height: 35px;
+        font-size: 13px;
+        margin: 5px;
+    }
+    .mainphoto{
+        width: 100%;
+        height: auto;
+        margin: 0;
+        opacity: 25%;
+    }
+    .maintext {
+        position: static;
+        margin: 20px auto;
+        font-size: 16px;
+        text-align: center;
+    }
+    .boxes{
+        position: static;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        margin: 0 auto 50px auto;
+    }
+    .boxone, .boxtwo, .boxthree, .boxfour{
+        width: 80%;
+        max-width: 260px;
+        height: 110px;
+        border-radius: 12px;
+    }
+    .iconpc, .iconps, .iconxbox, .iconnintendo {
+        width: 50px;
+    }
+    .pc, .ps, .xbox, .nintendo {
+        font-size: 14px;
+    }
+}
+</style>
+</html>
